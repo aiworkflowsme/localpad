@@ -1,0 +1,18 @@
+{
+  "name": "LocalPad Controller",
+  "short_name": "LocalPad",
+  "start_url": "/controller",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101416",
+  "theme_color": "#101416",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
